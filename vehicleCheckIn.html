@@ -45,16 +45,12 @@
 	<div class ="vehicle-checkin">
 		<p><b>OPERATIONS / VEHICLE CHECK-IN</b></p>
 			<p><b>Vehicle check-in</b></p>
-		<div class ="progress-checkin">
-			<a href ="#customer-vehicle-reg" id ="step1">1.  Customer & vehicle</a>
-			<a href ="#b">2.  Eligibility & slot</a>
-			<a href ="#c">3.  Confirm arrival</a>
-		</div>
+
 		
 		
 		<div id ="customer-vehicle-reg">
 			<div class ="first-div-customer-vehicle">
-				<p>1.1 Customer and vehicle checking</p>
+				<p>1. Customer and vehicle checking</p>
 				<p>Verify customer ID or vehicle plate records (if any)</p>
 				<input type="text" id="verifySearchBar" placeholder="C0001 / ABC1234" maxlength="7">
 				<input type="button" id="searcher" value="Find customer / vehicle">
@@ -63,31 +59,31 @@
 					<p id ="status">Vehicle plate / customer ID status will show here!</p>
 				</div>
 			</div>
-			<p>1.2 Customer and vehicle registration</p>
+			<p>2. Customer and vehicle registration</p>
 			<div class ="second-div-customer-vehicle">
 				<div class ="sdcv-fields">
 					<p>Customer ID <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="X####" maxlength="5">
+					<input type="text" id="cusID" placeholder="X####" maxlength="5" required>
 				</div>
 				<div class ="sdcv-fields">
 					<p>Customer name <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="Name" maxlength="50">
+					<input type="text" id="cusName" placeholder="Name" maxlength="50" required>
 				</div>
 				<div class ="sdcv-fields">
 					<p>Contact number <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="09XXXXXXXXX" maxlength="11">
+					<input type="text" id="cusNumber" placeholder="09XXXXXXXXX" maxlength="11" required>
 				</div>
 				<div class ="sdcv-fields">
 					<p>Vehicle plate <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="XXX####" maxlength="7">
+					<input type="text" id="vehPlate" placeholder="XXX####" maxlength="7" required>
 				</div>
 				<div class ="sdcv-fields">
 					<p>Vehicle model <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="XXXXXXXX" maxlength="50">
+					<input type="text" id="vehModel" placeholder="XXXXXXXX" maxlength="50" required>
 				</div>
 				<div class ="sdcv-fields">
 					<p>Body type <span>*</span></p>
-					<select id="bodyType" name="Body Type">
+					<select id="bodyType" name="Body Type" required>
 						<option value="" selected>--Please choose an option--</option>
 						<option value="Coupe">Coupe</option>
 						<option value="Sedan">Sedan</option>
@@ -104,21 +100,21 @@
 				</div>
 				<div class ="sdcv-fields">
 					<p>Wheel count <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="###" maxlength="3">
+					<input type="text" id="wheelCount" placeholder="###" maxlength="3" required>
 				</div>
 				<div class ="sdcv-fields">
 					<p>Vehicle color <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="XXXXXXXXX" maxlength="50">
+					<input type="text" id="vehColor" placeholder="XXXXXXXXX" maxlength="50" required>
 				</div>
 				<div class ="sdcv-fields">
-					<p>Customer ID (linked) <span>*</span></p>
-					<input type="text" id="actualBar" placeholder="C0001" maxlength="5">
+					<p>Parking slot assignment <span>*</span></p>
+					<input type="text" id="parkingSlot" placeholder="A-001" maxlength="5" required>
 				</div>
 			</div>
 			<div class ="third-div-customer-vehicle">
 				<p>Required fields marked <span>*</span></p>
 				<input type="button" id="searcher" value="Continue to eligibility & slots →">
-				<input type="button" id="searcher" value="Clear all fields">
+				<input type="button" id="clearer" value="Clear all fields">
 			</div>
 		</div>
 		<p>Group 8 • Parks @ Us</p>
