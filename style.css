@@ -432,10 +432,10 @@ header{
 	padding-top: 10vh;
 	padding-left: 17vw;
 	background-color: #f3f6fa;
-	height: 300vh;
+	height: 150vh;
 	width: 83.2vw;
 	display: grid;
-	grid-template-rows: 7vh 11vh 7vh 110vh 1vh 10vh 40vh 100vh 30vh;
+	grid-template-rows: 7vh 11vh 105vh 1vh;
 	font-family: Inter;
 	align-items: center;
 }
@@ -448,44 +448,10 @@ header{
 	font-size: 4vh;
 	font-weight: bold;
 }
-.vehicle-checkin > p:nth-child(5){
+.vehicle-checkin > p:nth-child(4){
 	color: #52667A;
 	font-size: 1.6vh;
 	padding-left: 0.3vw;
-}
-
-/*++++++++++++++++++++++++++++++++++++++++++++++=vehicle check-in 1st row style++++++++++++++++++++++++++++++++++++++++++++++=*/
-
-.progress-checkin{
-	padding-left: 0.2vw;
-	position: sticky;
-	top: 10vh;
-	height: 6vh;
-	width: 81vw;
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	font-family: Inter;
-	align-items: center;
-	justify-content: flex-start;
-}
-.progress-checkin > a{
-	font-weight: bold;
-	color: #52667A;
-	font-size: 2vh;
-	background-color: #ffffff;
-	text-decoration: none;
-	padding: 1.5vh 13.2vw 1.5vh 1.8vw;
-	border-radius: 1rem;
-	width: 11vw;
-}
-#customer-vehicle-reg{
-	scroll-margin-top: 18vh;
-}
-#b{
-	scroll-margin-top: 18vh;
-}
-#c{
-	scroll-margin-top: 18vh;
 }
 
 /*++++++++++++++++++++++++++++++++++++++++++++++=customer-vehicle-reg style++++++++++++++++++++++++++++++++++++++++++++++=*/
@@ -613,6 +579,10 @@ header{
 }
 .sdcv-fields > p > span{
 	color: #AB3540;
+}
+.field-error {
+    border: 2px solid #c62828;
+    background-color: #fff5f5;
 }
 
 /*++++++++++++++++++++++++++++++++++++++++++++++=customer-vehicle-reg 3rd row style++++++++++++++++++++++++++++++++++++++++++++++=*/
