@@ -26,19 +26,6 @@ function updateDateTime() {
 
 updateDateTime();
 
-const step1reg = document.getElementById("customer-vehicle-reg");
-const step1 = document.getElementById("step1");
-
-if (step1reg && step1) {
-	step1reg.addEventListener("click", function () {
-		clickStep1reg();
-	});
-}
-
-function clickStep1reg() {
-	step1.style.color = "#2466A0";
-}
-
 const verify = document.getElementById("verifySearchBar");
 const status = document.getElementById("status");
 const statusHolder = document.getElementById("statusHolder");
