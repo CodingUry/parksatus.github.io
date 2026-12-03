@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Vehicle check-in</title>
+    <link rel="icon" type="image/png" href="images/ustlogo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+        <div>
+        </div>
+        <div class="htitle">
+            <p><b>PARKS @ US / STAFF PORTAL</b></p>
+        </div>
+        <div class="time">
+            <p id="datetime"></p>
+        </div>
+    </header>
+	
+
+    <div class="sidebarsudo">
+        <div class="sidebar">
+                <p>Parks @ Us</p>
+        </div>
+		<div class ="options">
+			<p>STAFF WORKSPACE</p>
+			<ul>
+				<li><a href="index.html">Overview</a></li>
+				<li><a href="customersVehicles.html">Customers & vehicles</a></li>
+				<li><a href="vehicleCheckIn.html">Vehicle check-in</a></li>
+				<li><a href="parkingSlots.html">Parking slots</a></li>
+				<li><a href="vehicleCheckOut.html">Vehicle check-out</a></li>
+				<li><a href="payments.html">Payments</a></li>
+				<li><a href="staffSched.html">Staff & schedules</a></li>
+				<li><a href="bans.html">Bans & appeals</a></li>
+			</ul>
+		</div>
+        <p>Group 8<br>Lunes · Tinoy<br>Torres · Pagalilauan</p>
+    </div>
+	
+	
+	<div class ="vehicle-checkin">
+		<p><b>OPERATIONS / VEHICLE CHECK-IN</b></p>
+			<p><b>Vehicle check-in</b></p>
+		<div class ="progress-checkin">
+			<a href ="#customer-vehicle-reg" id ="step1">1.  Customer & vehicle</a>
+			<a href ="#b">2.  Eligibility & slot</a>
+			<a href ="#c">3.  Confirm arrival</a>
+		</div>
+		
+		
+		<div id ="customer-vehicle-reg">
+			<div class ="first-div-customer-vehicle">
+				<p>1.1 Customer and vehicle checking</p>
+				<p>Verify customer ID or vehicle plate records (if any)</p>
+				<input type="text" id="verifySearchBar" placeholder="C0001 / ABC1234" maxlength="7">
+				<input type="button" id="searcher" value="Find customer / vehicle">
+				<p>if a customer ID or vehicle plate appeared to have ban, they cannot proceed to registration below to continue</p>
+				<div id ="statusHolder">
+					<p id ="status">Vehicle plate / customer ID status will show here!</p>
+				</div>
+			</div>
+			<p>1.2 Customer and vehicle registration</p>
+			<div class ="second-div-customer-vehicle">
+				<div class ="sdcv-fields">
+					<p>Customer ID <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="X####" maxlength="5">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Customer name <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="Name" maxlength="50">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Contact number <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="09XXXXXXXXX" maxlength="11">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Vehicle plate <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="XXX####" maxlength="7">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Vehicle model <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="XXXXXXXX" maxlength="50">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Body type <span>*</span></p>
+					<select id="bodyType" name="Body Type">
+						<option value="" selected>--Please choose an option--</option>
+						<option value="Coupe">Coupe</option>
+						<option value="Sedan">Sedan</option>
+						<option value="SUV">SUV</option>
+						<option value="Van">Van</option>
+						<option value="Motorcycle">Motorcycle</option>
+						<option value="Truck">Truck</option>
+						<option value="Convertible">Convertible</option>
+						<option value="Crossover">Crossover</option>
+						<option value="Hatchback">Hatchback</option>
+						<option value="Wagon">Wagon</option>
+						<option value="Microcar">Microcar</option>
+					</select>
+				</div>
+				<div class ="sdcv-fields">
+					<p>Wheel count <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="###" maxlength="3">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Vehicle color <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="XXXXXXXXX" maxlength="50">
+				</div>
+				<div class ="sdcv-fields">
+					<p>Customer ID (linked) <span>*</span></p>
+					<input type="text" id="actualBar" placeholder="C0001" maxlength="5">
+				</div>
+			</div>
+			<div class ="third-div-customer-vehicle">
+				<p>Required fields marked <span>*</span></p>
+				<input type="button" id="searcher" value="Continue to eligibility & slots →">
+				<input type="button" id="searcher" value="Clear all fields">
+			</div>
+		</div>
+		<p>Group 8 • Parks @ Us</p>
+	</div>
+	
+<script src="script.js"></script>
+</body>
+</html>

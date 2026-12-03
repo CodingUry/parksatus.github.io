@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Payments</title>
+    <link rel="icon" type="image/png" href="images/ustlogo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+        <div>
+        </div>
+        <div class="htitle">
+            <p><b>PARKS @ US / STAFF PORTAL</b></p>
+        </div>
+        <div class="time">
+            <p id="datetime"></p>
+        </div>
+    </header>
+	
+
+    <div class="sidebarsudo">
+        <div class="sidebar">
+                <p>Parks @ Us</p>
+        </div>
+		<div class ="options">
+			<p>STAFF WORKSPACE</p>
+			<ul>
+				<li><a href="index.html">Overview</a></li>
+				<li><a href="customersVehicles.html">Customers & vehicles</a></li>
+				<li><a href="vehicleCheckIn.html">Vehicle check-in</a></li>
+				<li><a href="parkingSlots.html">Parking slots</a></li>
+				<li><a href="vehicleCheckOut.html">Vehicle check-out</a></li>
+				<li><a href="payments.html">Payments</a></li>
+				<li><a href="staffSched.html">Staff & schedules</a></li>
+				<li><a href="bans.html">Bans & appeals</a></li>
+			</ul>
+		</div>
+        <p>Group 8<br>Lunes · Tinoy<br>Torres · Pagalilauan</p>
+    </div>
+	
+	
+	<div class ="custVeh">
+		<p><b>OPERATIONS / PAYMENTS</b></p>
+		<p><b>Payments</b></p>
+		<div class ="vehCheckOutButtonContainer">
+			<a href ="" class ="button1vehCheckout">View receipt</a>
+			<input type="text" class="vehCheckOutTextContainer" placeholder="XXX####" maxlength="7">
+		</div>
+		
+		<div class ="custVeh2ndRow">
+			<p>Today's total payment overview</p>
+			<div class ="amountAndDate">
+				<p>₱350.00</p>
+				<p id ="date">datetodayq</p>
+			</div>
+			<div class ="recorded">
+					<p>Recorded</p>
+			</div>
+		</div>
+		
+		
+		<div class ="custVeh3rdRow">
+			<p>Payment history</p>
+			<p>Search by Payment Receipt Number or Vehicle Plate Number.</p>
+			<table>
+				<thead>
+					<tr>
+						<th>RECEIPT / PLATE</th>
+						<th>AMOUNT</th>
+						<th>PAYMENT DATE</th>
+						<th>METHOD</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>P0101 · ABC1234</td>
+						<td>₱100.00</td>
+						<td>18 Jun 2026</td>
+						<td>Cash</td>
+					</tr>
+					<tr>
+						<td>P0102 · JKL3456</td>
+						<td>₱150.00</td>
+						<td>18 Jun 2026</td>
+						<td>E-Wallet</td>
+					</tr>
+					<tr>
+						<td>P0103 · MNO7890</td>
+						<td>₱100.00</td>
+						<td>18 Jun 2026</td>
+						<td>Debit Card</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+		
+		<p> Group 8 • Parks @ Us</p>
+	</div>
+	
+	
+<script src="script.js"></script>
+</body>
+</html>

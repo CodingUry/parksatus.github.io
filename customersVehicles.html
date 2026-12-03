@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Customers & vehicles</title>
+    <link rel="icon" type="image/png" href="images/ustlogo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+        <div>
+        </div>
+        <div class="htitle">
+            <p><b>PARKS @ US / STAFF PORTAL</b></p>
+        </div>
+        <div class="time">
+            <p id="datetime"></p>
+        </div>
+    </header>
+	
+
+    <div class="sidebarsudo">
+        <div class="sidebar">
+                <p>Parks @ Us</p>
+        </div>
+		<div class ="options">
+			<p>STAFF WORKSPACE</p>
+			<ul>
+				<li><a href="index.html">Overview</a></li>
+				<li><a href="customersVehicles.html">Customers & vehicles</a></li>
+				<li><a href="vehicleCheckIn.html">Vehicle check-in</a></li>
+				<li><a href="parkingSlots.html">Parking slots</a></li>
+				<li><a href="vehicleCheckOut.html">Vehicle check-out</a></li>
+				<li><a href="payments.html">Payments</a></li>
+				<li><a href="staffSched.html">Staff & schedules</a></li>
+				<li><a href="bans.html">Bans & appeals</a></li>
+			</ul>
+		</div>
+        <p>Group 8<br>Lunes · Tinoy<br>Torres · Pagalilauan</p>
+    </div>
+	
+	
+	<div class ="custVeh">
+		<p><b>OPERATIONS / CUSTOMERS & VEHICLES</b></p>
+		<p><b>Customers & vehicles</b></p>
+		<div class ="vehCheckOutButtonContainer">
+			<a href ="" class ="button1vehCheckout">+ Add customer & vehicle</a>
+			<input type="text" class="vehCheckOutTextContainer" placeholder="XXX####" maxlength="7">
+		</div>
+		
+		<div class ="custVeh2ndRow">
+			<p>Find an existing customer / vehicle</p>
+			<div class ="custVehSearchGroup">
+				<p>Enter information here</p>
+				<input type="text" placeholder="Maria Santos / ABC1234 /Toyota Vios">
+			</div>
+			<input type="button" class="buttonCustVehSearch" value="Search">
+		</div>
+		
+		
+		<div class ="custVeh3rdRow">
+			<p>Find an existing customer / vehicle</p>
+			<p>3 customers · 3 vehicle</p>
+			<table>
+				<thead>
+					<tr>
+						<th>CUSTOMER</th>
+						<th>CONTACT</th>
+						<th>VEHICLE / PLATE</th>
+						<th>BODY / WHEELS</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Maria Santos · C0001</td>
+						<td>09171234567</td>
+						<td>Toyota Vios · Silver · ABC1234</td>
+						<td>Sedan · 4 wheels</td>
+					</tr>
+					<tr>
+						<td>Jose Reyes · C0002</td>
+						<td>09181234567</td>
+						<td>Honda CR-V · Black · DEF5678</td>
+						<td>SUV · 4 wheels</td>
+					</tr>
+					<tr>
+						<td>Ana Cruz · C0003</td>
+						<td>09171234567</td>
+						<td>Honda City · White · GHI9012</td>
+						<td>Sedan · 4 wheels</td>
+					</tr>
+				</tbody>
+			</table>
+			<input type="button" class="viewMore" value="View more records">			
+		</div>
+		
+		<p> Group 8 • Parks @ Us</p>
+	</div>
+	
+	
+<script src="script.js"></script>
+</body>
+</html>
